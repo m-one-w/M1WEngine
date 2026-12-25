@@ -138,7 +138,7 @@ The system design document was created through the draw.io web UI.
 All system modules are created to reflect the design choices defined in the [system design specification](./docs/M1WEngine_System_Design.png)
 
 ## Community
-There is an active discord server for this project where you can meet the maintaners and ask any questions about features, or just join to hang out! The discord server can be found trough the following link:
+There is an active discord server for this project where you can meet the maintainers and ask any questions about features, or just join to hang out! The discord server can be found through the following link:
 ```
 https://discord.gg/vqdnJBfeT8
 ```
